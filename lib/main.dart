@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutterui/pages.dart/OnboardingPage.dart';
+import 'package:flutterui/pages.dart/onboardingPage.dart';
 
 void main() {
   runApp(const MyApp());
